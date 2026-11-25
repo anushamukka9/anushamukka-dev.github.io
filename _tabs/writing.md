@@ -10,6 +10,10 @@ seo:
 ---
 
 ## Featured
+**[Your Agent Gets the Union. It Should Get the Intersection.](https://anushamukka.com/posts/your-agent-gets-the-union/)** · by Anusha Mukka
+
+A shared agent account holds the union of every task's permissions. On computing effective permission as the intersection of agent, sponsor, and session scope instead, checked per tool call: a union that allowed 9 of 10 calls against an intersection gate that allowed 4 and denied 6, with all legitimate calls allowed, following the November 17, 2026 IETF session-scoped authorization draft.
+
 **[Your Agent Installs What It Remembers, Not What Is Safe](https://anushamukka.com/posts/your-agent-installs-what-it-remembers/)** · by Anusha Mukka
 
 Glow Labs found coding agents installing MCP servers archived in May 2025 and never to be patched, because the package name lives in training data: 17.3 million downloads since July 2025 and an unpatched Puppeteer RCE. On the install gate that checks the proposal instead of trusting the recall: an archived list, one approved server per service, and a pinned version, with measured demo results.
