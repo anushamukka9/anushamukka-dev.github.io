@@ -169,3 +169,4 @@ I also publish on [DEV Community](https://dev.to/anusha_mukka) - essays on scale
 - [Your Log File Can Hijack Your Agent: Sanitize Logs Before the Model Reads Them](https://dev.to/anusha_mukka/your-log-file-can-hijack-your-agent-sanitize-logs-before-the-model-reads-them-55h9)
 - [Your Coding Agent Reads the Folder First: Scan the Workspace Before You Start It](https://dev.to/anusha_mukka/your-coding-agent-reads-the-folder-first-scan-the-workspace-before-you-start-it-299f)
 - [Your MCP Server Listens to Everyone: Authenticate the Caller, Not the Address](https://dev.to/anusha_mukka/your-mcp-server-listens-to-everyone-authenticate-the-caller-not-the-address-53al)
+- [Registered Is Not Trusted: Check the MCP OAuth Flow Before the Code Leaves](https://dev.to/anusha_mukka/registered-is-not-trusted-check-the-mcp-oauth-flow-before-the-code-leaves-30k6)
