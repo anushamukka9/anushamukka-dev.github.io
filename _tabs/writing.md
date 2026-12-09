@@ -10,6 +10,10 @@ seo:
 ---
 
 ## Featured
+**[Whoever Calls /init First Owns Your MCP Server](https://anushamukka.com/posts/whoever-calls-init-first-owns-your-mcp-server/)** · by Anusha Mukka
+
+VulnCheck's December 4, 2026 advisory CVE-2026-145359 (CVSS 9.2) showed an uninitialized MCPJungle gateway handing its admin token to the first caller to POST /init, with code execution two requests later. On treating initialization as a claim instead of a setup step: loopback only, a one-time secret generated on the host, no dev mode at setup, and a route that closes after the claim, with measured demo results.
+
 **[Your Agent Gets the Union. It Should Get the Intersection.](https://anushamukka.com/posts/your-agent-gets-the-union/)** · by Anusha Mukka
 
 A shared agent account holds the union of every task's permissions. On computing effective permission as the intersection of agent, sponsor, and session scope instead, checked per tool call: a union that allowed 9 of 10 calls against an intersection gate that allowed 4 and denied 6, with all legitimate calls allowed, following the November 17, 2026 IETF session-scoped authorization draft.
