@@ -174,3 +174,4 @@ I also publish on [DEV Community](https://dev.to/anusha_mukka) - essays on scale
 - [Your Coding Agent Reads the Folder First: Scan the Workspace Before You Start It](https://dev.to/anusha_mukka/your-coding-agent-reads-the-folder-first-scan-the-workspace-before-you-start-it-299f)
 - [Your MCP Server Listens to Everyone: Authenticate the Caller, Not the Address](https://dev.to/anusha_mukka/your-mcp-server-listens-to-everyone-authenticate-the-caller-not-the-address-53al)
 - [Registered Is Not Trusted: Check the MCP OAuth Flow Before the Code Leaves](https://dev.to/anusha_mukka/registered-is-not-trusted-check-the-mcp-oauth-flow-before-the-code-leaves-30k6)
+- [Your Agent Reads What You Cannot See: Inventory Hidden Instructions Before It Follows Them](https://dev.to/anusha_mukka/your-agent-reads-what-you-cannot-see-inventory-hidden-instructions-before-it-follows-them-48oe)
