@@ -10,6 +10,10 @@ seo:
 ---
 
 ## Featured
+**[No Patch Is Coming: Gate the MCP Server You Cannot Fix](https://anushamukka.com/posts/no-patch-is-coming/)** · by Anusha Mukka
+
+NVD published six MCP and coding agent CVEs on December 21, 2026. Three products got a fixed release and three did not: mcp-python-interpreter, cli-mcp-server, and Continue CLI. On becoming the fix when upgrade is not a plan: a caller token in front of the server, the code execution tool disabled until a fix ships, file paths canonicalized to the allowed directory, and shell markers rejected in search patterns, with measured demo results.
+
 **[Whoever Calls /init First Owns Your MCP Server](https://anushamukka.com/posts/whoever-calls-init-first-owns-your-mcp-server/)** · by Anusha Mukka
 
 VulnCheck's December 4, 2026 advisory CVE-2026-145359 (CVSS 9.2) showed an uninitialized MCPJungle gateway handing its admin token to the first caller to POST /init, with code execution two requests later. On treating initialization as a claim instead of a setup step: loopback only, a one-time secret generated on the host, no dev mode at setup, and a route that closes after the claim, with measured demo results.
